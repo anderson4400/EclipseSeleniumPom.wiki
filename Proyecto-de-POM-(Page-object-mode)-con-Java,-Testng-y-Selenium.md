@@ -17,7 +17,8 @@ navegador tales como los clic ect.
 
 Los test (Login_test y AddEmployee_Test) cada uno contiene un @BeforeTest y @AfterTest ya configurado en la parte de Login_test utiliza la clase de login y para AddEmployee_Test utilizar la classe de AddEmployee, Logout y tambien Loging de esa manera reutiliza la primera parte del login para realizar 3 acciones la cuales son iniaciar seccion, agregar un addEmployee y realizar un logout.
 
-
+en caso de descargar el proyecto y quieres cambiar la version del Driver sigue los siguientes pasos:
+esta es la ubicacion del driver "440040POM\src\main\resources\driver" solo seria descargar otra version y remplazarlo por el actual.
 
 
 
